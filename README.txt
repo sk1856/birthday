@@ -1,0 +1,1 @@
+Upload the contents of this folder to a public GitHub repository. Enable Settings > Pages > Deploy from branch > main > /(root). This website is public.
